@@ -1,4 +1,4 @@
-Current work: OCaml, semantics, Rocq, and Rust compiler internals.
+Current focus: OCaml, semantics, Rocq, and Rust compiler internals.
 
 ```text
     //
