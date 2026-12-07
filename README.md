@@ -6,6 +6,6 @@ Current focus: OCaml, semantics, Rocq, and Rust compiler internals.
  (__/ \  _  _
     \  \/ \/ \
     (         )\
-     \_______/
+     \_______/  \  
       ||   ||
       ||   ||
